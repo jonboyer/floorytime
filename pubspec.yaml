@@ -1,0 +1,40 @@
+name: floorytime
+description: "A floor plan generator for web and Windows desktop."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Unique IDs
+  uuid: ^4.5.1
+
+  # File picking / saving
+  file_picker: ^8.1.7
+  path_provider: ^2.1.5
+
+  # PDF rendering (pdfium on desktop, pdf.js on web)
+  pdfx: ^2.6.1
+
+  # PDF generation
+  pdf: ^3.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/config/default_config.json

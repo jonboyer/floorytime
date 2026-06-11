@@ -1,0 +1,13 @@
+{
+  "internalWallThicknessMm": 100,
+  "externalWallThicknessMm": 200,
+  "doorWidthMm": 900,
+  "gridSizeMm": 100,
+  "snapToleranceMm": 150,
+  "alignmentToleranceMm": 200,
+  "softBoundaryStyle": "dashed",
+  "softBoundaryColor": "#888888",
+  "softBoundaryDashPattern": [8.0, 4.0],
+  "dimensionsVisible": true,
+  "defaultRoomLabel": "Room"
+}
